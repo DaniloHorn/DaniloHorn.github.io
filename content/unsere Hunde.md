@@ -35,7 +35,7 @@ date = 2025-08-31
   </a>
 
   <a href="/unsere-hunde/#benny" class="tc no-underline">
-    {{< figure src="/images/benny/benny1.jpg" alt="Benny">}}
+    {{< figure src="/images/benny/benny1.jpeg" alt="Benny">}}
     <div class="f6 mt1">Benny</div>
   </a>
 
@@ -49,9 +49,39 @@ date = 2025-08-31
     <div class="f6 mt1">Mila</div>
   </a>
   
-  <a href="/unsere-hunde/#louwinniava" class="tc no-underline">
-    {{< figure src="/images/louWinniAva/louWinniAva1.jpeg" alt="LouWinniAva">}}
-    <div class="f6 mt1">Lou Winni Ava</div>
+  <a href="/unsere-hunde/#lou" class="tc no-underline">
+    {{< figure src="/images/lou/lou1.jpeg" alt="Lou">}}
+    <div class="f6 mt1">Lou</div>
+  </a>
+
+  <a href="/unsere-hunde/#winnie" class="tc no-underline">
+    {{< figure src="/images/winnie/winnie1.jpeg" alt="Winnie">}}
+    <div class="f6 mt1">Winnie</div>
+  </a>
+
+  <a href="/unsere-hunde/#momo" class="tc no-underline">
+    {{< figure src="/images/momo/momo1.jpeg" alt="Momo">}}
+    <div class="f6 mt1">Momo</div>
+  </a>
+
+  <a href="/unsere-hunde/#ruby" class="tc no-underline">
+    {{< figure src="/images/ruby/ruby1.jpeg" alt="Ruby">}}
+    <div class="f6 mt1">Ruby</div>
+  </a>
+
+  <a href="/unsere-hunde/#archie" class="tc no-underline">
+    {{< figure src="/images/archie/archie1.jpeg" alt="Archie">}}
+    <div class="f6 mt1">Archie</div>
+  </a>
+
+  <a href="/unsere-hunde/#faivel" class="tc no-underline">
+    {{< figure src="/images/faivel/faivel1.jpeg" alt="Faivel">}}
+    <div class="f6 mt1">Faivel</div>
+  </a>
+
+  <a href="/unsere-hunde/#bobby" class="tc no-underline">
+    {{< figure src="/images/bobby/bobby1.jpeg" alt="Bobby">}}
+    <div class="f6 mt1">Bobby</div>
   </a>
 </div>
 <br><br><br>
@@ -149,12 +179,12 @@ Victoria ist eine schüchterne, ruhige Hündin, die sich gut mit Artgenossen ver
 <div id="benny"></div>
 <div class="centered-content2 single-flex" style="display: flex; background-color:rgb(255, 255, 255); padding: 1.5rem; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
   <div style="display: flex;">
-    {{< figure src="/images/benny/benny1.jpg" alt="Benny" width="300px" >}}
+    {{< figure src="/images/benny/benny1.jpeg" alt="Benny" width="300px" >}}
   </div>
   <div style="flex: 1;">
     <h2 style="margin-top: 0; color: #333;">Benny</h2>
     <p style="font-size: 1.1rem; line-height: 1.6; color: #444;">
-Benny ist ein fröhlicher, verspielter Beagle-Mischlingwelpe, der dringend ein liebevolles Zuhause sucht, bevor er im Tierheim erwachsen wird.
+Benny wurde als Welpe auf der Strasse gefunden und ist inzwischen zu einem stattlichen, unkomplizierten und sehr sozialen Rüden herangewachsen, der schon viel zu lange auf seine eigene Familie wartet.
     </p>
     <a href="/benny/" style="display: inline-block; margin-top: 1rem; background-color: oklch(46.811% 0.08195 174.359); color: white; padding: 0.5rem 1rem; border-radius: 5px; text-decoration: none;">Mehr erfahren</a>
   </div>
@@ -191,16 +221,106 @@ Mila überlebte zwei Jahre allein auf der Strasse, bekam dort zweimal Welpen und
 </div>
 
 <br>
-<div id="louwinniava"></div>
+<div id="lou"></div>
 <div class="centered-content2 single-flex" style="display: flex; background-color:rgb(255, 255, 255); padding: 1.5rem; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
   <div style="display: flex;">
-    {{< figure src="/images/louWinniAva/louWinniAva1.jpeg" alt="LouWinniAva" width="300px" >}}
+    {{< figure src="/images/lou/lou1.jpeg" alt="Lou" width="300px" >}}
   </div>
   <div style="flex: 1;">
-    <h2 style="margin-top: 0; color: #333;">Lou Winni Ava</h2>
+    <h2 style="margin-top: 0; color: #333;">Lou</h2>
     <p style="font-size: 1.1rem; line-height: 1.6; color: #444;">
-Winni, Ava und Lou sind drei etwa 5 Monate alte, vollständig geimpfte Welpen, verspielt, neugierig und bereit für ein liebevolles Zuhause – Lou selbstbewusst und frech, Winni anfangs schüchtern, dann mutig. Die kleinen Schätze wiegen ca. 9 kg, werden klein bis mittelgross und warten darauf, ihr Herz zu verschenken.
+Lou wurde als Welpe mit ihren Schwestern ausgesetzt und ist bei uns erwachsen geworden. Sie ist eine soziale, sehr aktive Hündin, versteht sich gut mit anderen Hunden und braucht bei neuen Menschen anfangs etwas Zeit.
     </p>
-    <a href="/louwinniava/" style="display: inline-block; margin-top: 1rem; background-color: oklch(46.811% 0.08195 174.359); color: white; padding: 0.5rem 1rem; border-radius: 5px; text-decoration: none;">Mehr erfahren</a>
+    <a href="/lou/" style="display: inline-block; margin-top: 1rem; background-color: oklch(46.811% 0.08195 174.359); color: white; padding: 0.5rem 1rem; border-radius: 5px; text-decoration: none;">Mehr erfahren</a>
+  </div>
+</div>
+
+<br>
+<div id="winnie"></div>
+<div class="centered-content2 single-flex" style="display: flex; background-color:rgb(255, 255, 255); padding: 1.5rem; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+  <div style="display: flex;">
+    {{< figure src="/images/winnie/winnie1.jpeg" alt="Winnie" width="300px" >}}
+  </div>
+  <div style="flex: 1;">
+    <h2 style="margin-top: 0; color: #333;">Winnie</h2>
+    <p style="font-size: 1.1rem; line-height: 1.6; color: #444;">
+Winnie wurde als Welpe mit ihren Schwestern ausgesetzt und ist bei uns erwachsen geworden. Sie ist eine soziale, sehr aktive Hündin, lebt im Rudel und fasst bei neuen Menschen mit etwas Zeit Vertrauen.
+    </p>
+    <a href="/winnie/" style="display: inline-block; margin-top: 1rem; background-color: oklch(46.811% 0.08195 174.359); color: white; padding: 0.5rem 1rem; border-radius: 5px; text-decoration: none;">Mehr erfahren</a>
+  </div>
+</div>
+
+<br>
+<div id="momo"></div>
+<div class="centered-content2 single-flex" style="display: flex; background-color:rgb(255, 255, 255); padding: 1.5rem; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+  <div style="display: flex;">
+    {{< figure src="/images/momo/momo1.jpeg" alt="Momo" width="300px" >}}
+  </div>
+  <div style="flex: 1;">
+    <h2 style="margin-top: 0; color: #333;">Momo</h2>
+    <p style="font-size: 1.1rem; line-height: 1.6; color: #444;">
+Momo verlor als Welpe nach einem Autounfall ein Bein – heute rennt und spielt er auf drei Beinen genauso schnell wie die anderen. Ein sozialer, fröhlicher Sonnenschein, der Menschen liebt.
+    </p>
+    <a href="/momo/" style="display: inline-block; margin-top: 1rem; background-color: oklch(46.811% 0.08195 174.359); color: white; padding: 0.5rem 1rem; border-radius: 5px; text-decoration: none;">Mehr erfahren</a>
+  </div>
+</div>
+
+<br>
+<div id="ruby"></div>
+<div class="centered-content2 single-flex" style="display: flex; background-color:rgb(255, 255, 255); padding: 1.5rem; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+  <div style="display: flex;">
+    {{< figure src="/images/ruby/ruby1.jpeg" alt="Ruby" width="300px" >}}
+  </div>
+  <div style="flex: 1;">
+    <h2 style="margin-top: 0; color: #333;">Ruby</h2>
+    <p style="font-size: 1.1rem; line-height: 1.6; color: #444;">
+Ruby wurde bei einem abgelegenen Bahnhof gefunden und lebt nun sicher bei uns im Tierheim. Sie ist eine soziale Hündin, die die Nähe zu Menschen liebt.
+    </p>
+    <a href="/ruby/" style="display: inline-block; margin-top: 1rem; background-color: oklch(46.811% 0.08195 174.359); color: white; padding: 0.5rem 1rem; border-radius: 5px; text-decoration: none;">Mehr erfahren</a>
+  </div>
+</div>
+
+<br>
+<div id="archie"></div>
+<div class="centered-content2 single-flex" style="display: flex; background-color:rgb(255, 255, 255); padding: 1.5rem; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+  <div style="display: flex;">
+    {{< figure src="/images/archie/archie1.jpeg" alt="Archie" width="300px" >}}
+  </div>
+  <div style="flex: 1;">
+    <h2 style="margin-top: 0; color: #333;">Archie</h2>
+    <p style="font-size: 1.1rem; line-height: 1.6; color: #444;">
+Archie wurde als Welpe auf der Strasse gefunden. Er ist ein sehr verschmuster Hund, liebt die Nähe zu Menschen und ist das Leben im Rudel mit anderen Hunden gewohnt.
+    </p>
+    <a href="/archie/" style="display: inline-block; margin-top: 1rem; background-color: oklch(46.811% 0.08195 174.359); color: white; padding: 0.5rem 1rem; border-radius: 5px; text-decoration: none;">Mehr erfahren</a>
+  </div>
+</div>
+
+<br>
+<div id="faivel"></div>
+<div class="centered-content2 single-flex" style="display: flex; background-color:rgb(255, 255, 255); padding: 1.5rem; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+  <div style="display: flex;">
+    {{< figure src="/images/faivel/faivel1.jpeg" alt="Faivel" width="300px" >}}
+  </div>
+  <div style="flex: 1;">
+    <h2 style="margin-top: 0; color: #333;">Faivel</h2>
+    <p style="font-size: 1.1rem; line-height: 1.6; color: #444;">
+Faivel wurde in sehr schlechtem Zustand bei einer Fabrik gefunden und hat sich mit viel Liebe erholt. Er ist aktiv, jagt gerne, braucht viel Bewegung und ist sozial, lieb und sehr verschmust.
+    </p>
+    <a href="/faivel/" style="display: inline-block; margin-top: 1rem; background-color: oklch(46.811% 0.08195 174.359); color: white; padding: 0.5rem 1rem; border-radius: 5px; text-decoration: none;">Mehr erfahren</a>
+  </div>
+</div>
+
+<br>
+<div id="bobby"></div>
+<div class="centered-content2 single-flex" style="display: flex; background-color:rgb(255, 255, 255); padding: 1.5rem; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+  <div style="display: flex;">
+    {{< figure src="/images/bobby/bobby1.jpeg" alt="Bobby" width="300px" >}}
+  </div>
+  <div style="flex: 1;">
+    <h2 style="margin-top: 0; color: #333;">Bobby</h2>
+    <p style="font-size: 1.1rem; line-height: 1.6; color: #444;">
+Bobby wurde mit 3 Monaten angekettet und in schlechtem Zustand gefunden. Der liebe, verschmuste und treue Kerl wartet bis heute auf Menschen, die ihm endlich ein richtiges Zuhause schenken.
+    </p>
+    <a href="/bobby/" style="display: inline-block; margin-top: 1rem; background-color: oklch(46.811% 0.08195 174.359); color: white; padding: 0.5rem 1rem; border-radius: 5px; text-decoration: none;">Mehr erfahren</a>
   </div>
 </div>

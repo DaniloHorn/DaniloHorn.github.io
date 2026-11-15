@@ -7,23 +7,21 @@ title = 'Benny'
   <div style="flex: 2 1 400px; background-color: #ffffff; padding: 1.5rem 2rem; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); word-break: break-word;">
     <h2 style="color: #077052ff; margin-top: 0;">Benny</h2>
     <p style="font-size: 1.1rem; line-height: 1.6; color: rgb(0, 0, 0);">
-      <strong>Rasse:</strong> mischling
-      <br>
-      <strong>Geburtstag:</strong> 01.06.2025
-      <br>
       <strong>Geschlecht</strong> Männlich
       <br>
       <strong>Herkunft:</strong> Ruma / Serbien
       <br>
-      <strong>Gefunden am:</strong> 01.07.2025
+      <strong>Grösse:</strong> 60 cm
+      <br>
+      <strong>Gewicht:</strong> 26 kg
       <br><br>
-      Benny sucht ein Zuhause 🐾
+Benny sucht ein Zuhause 🐾
 
-Benny wurde ganz alleine auf der Strasse gefunden. Zum Glück traf er eine nette Frau, die ihn zu uns brachte.
-Er ist ein fröhlicher, etwa vier Monate alter Beagle-Mischling, freundlich, verspielt und einfach unglaublich süss.
+Benny wurde als Welpe auf der Strasse gefunden und lebt seitdem in unserem Tierheim. Mittlerweile ist er zu einem stattlichen Rüden herangewachsen und wartet schon viel zu lange darauf, endlich seine eigene Familie zu finden.
 
-💛 Bitte lasst Benny nicht im Tierheim erwachsen werden. Wer schenkt diesem kleinen Schatz noch vor dem kalten Winter ein warmes, liebevolles Zuhause?
+Benny ist ein unkomplizierter, lieber und sehr sozialer Hund, der mit seiner freundlichen Art schnell die Herzen erobert.
 
+💛 Wer schenkt Benny ein Für-immer-Zuhause?
 <br><br>
 
 </p>
