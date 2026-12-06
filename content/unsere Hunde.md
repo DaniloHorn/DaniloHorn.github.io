@@ -14,11 +14,6 @@ date = 2025-08-31
     <div class="f6 mt1">Teddy</div>
   </a>
 
-  <a href="/unsere-hunde/#dolly" class="tc no-underline">
-    {{< figure src="/images/dolly/dolly1.jpeg" alt="Dolly">}}
-    <div class="f6 mt1">Dolly</div>
-  </a>
-
   <a href="/unsere-hunde/#milica" class="tc no-underline">
     {{< figure src="/images/milica/milica2.jpeg" alt="Milica">}}
     <div class="f6 mt1">Milica</div>
@@ -112,21 +107,6 @@ date = 2025-08-31
 Teddy, ein bildschöner Shar Pei-Rüde von etwa 4 Jahren, sucht seine Menschen!
     </p>
     <a href="/teddy/" style="display: inline-block; margin-top: 1rem; background-color: oklch(46.811% 0.08195 174.359); color: white; padding: 0.5rem 1rem; border-radius: 5px; text-decoration: none;">Mehr erfahren</a>
-  </div>
-</div>
-
-<br>
-<div id="dolly"></div>
-<div class="centered-content2 single-flex" style="display: flex; background-color:rgb(255, 255, 255); padding: 1.5rem; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
-  <div style="display: flex;">
-    {{< figure src="/images/dolly/dolly1.jpeg" alt="Dolly" width="300px" >}}
-  </div>
-  <div style="flex: 1;">
-    <h2 style="margin-top: 0; color: #333;">Dolly</h2>
-    <p style="font-size: 1.1rem; line-height: 1.6; color: #444;">
-Sie ist ein kleiner Wirbelwind, der es liebt, zu kuscheln und mit anderen Hunden zu spielen. Dolly ist äusserst sozial – ob mit Menschen, Hunden, Katzen oder Kindern, sie kommt mit allen wunderbar aus.
-    </p>
-    <a href="/dolly/" style="display: inline-block; margin-top: 1rem; background-color: oklch(46.811% 0.08195 174.359); color: white; padding: 0.5rem 1rem; border-radius: 5px; text-decoration: none;">Mehr erfahren</a>
   </div>
 </div>
 
