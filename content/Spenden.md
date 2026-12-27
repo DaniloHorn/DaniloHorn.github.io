@@ -33,7 +33,7 @@ Vielen Dank für eure Unterstützung 🤍
       {{< heart >}} Jetzt Spenden
     </a>
   </div>
-  <img src="/images/twintqr.png" alt="TWINT | PayPal">
+  <img src="/images/twintqr.png" alt="TWINT QR-Code Strays in need Serbia">
 </div>
 <br>
 <!--GoFundMe-->
